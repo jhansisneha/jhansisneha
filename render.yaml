@@ -1,0 +1,46 @@
+services:
+  - type: web
+    name: jsk-campus-survey
+    runtime: docker
+    plan: free
+    repo: https://github.com/jhansisneha/gmu-vue-survey-fullstack
+    dockerfilePath: ./Dockerfile.portfolio
+    healthCheckPath: /
+  - type: web
+    name: jsk-missing-data
+    runtime: docker
+    plan: free
+    repo: https://github.com/jhansisneha/missing-data-tool-selective-mim
+    dockerfilePath: ./Dockerfile.portfolio
+    healthCheckPath: /
+  - type: web
+    name: jsk-campus-feedback
+    runtime: docker
+    plan: free
+    repo: https://github.com/jhansisneha/gmu-campus-feedback-service
+    dockerfilePath: ./Dockerfile.demo
+    healthCheckPath: /api/surveys
+  - type: web
+    name: jsk-survey-api
+    runtime: python
+    plan: free
+    repo: https://github.com/jhansisneha/student-survey-microservice-fastapi
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /openapi.json
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:////tmp/survey-demo.sqlite3
+  - type: web
+    name: jsk-django-survey
+    runtime: python
+    plan: free
+    repo: https://github.com/jhansisneha/gmu-django-student-survey
+    buildCommand: pip install -r requirements-demo.txt && python manage.py collectstatic --noinput
+    startCommand: python manage.py migrate --noinput && gunicorn survey_project.wsgi --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: survey_project.demo_settings
+      - key: DEMO_SECRET_KEY
+        generateValue: true
