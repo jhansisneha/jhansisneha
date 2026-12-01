@@ -1,88 +1,15 @@
-# Hi, I'm Jhansi Sneha Kamsali  
+# Jhansi Sneha Kamsali
 
-Email: jhansi.sneha@gmail.com
+I build applied AI systems and backend services. My work spans production LLM applications, document processing, and enterprise integrations. I have 8+ years of engineering experience and an MS in Computer Science from George Mason University.
 
-I am a Computer Science graduate student at George Mason University (graduating December 2025) with 8 years of prior industry experience in software integration, backend development, and cloud automation using TIBCO, MuleSoft, and Python.
+## Selected projects
 
-Currently focused on building scalable systems that integrate backend engineering, machine learning, and DevOps best practices.
+- **[Missing Data Explorer](https://github.com/jhansisneha/missing-data-tool-selective-mim)** · A React and FastAPI application for investigating gaps in tabular data. Upload a dataset and explore missing values by feature before choosing a treatment.
+- **[Campus Survey](https://github.com/jhansisneha/gmu-vue-survey-fullstack)** · A Vue application for collecting campus visit feedback. The form, record list and editing workflow illustrate a complete CRUD interface.
+- **[Multimodal Emotion Analysis](https://github.com/jhansisneha/emotion-detection-multimodal-clean/blob/main/Group11_EmotionDetectionUsingMultiModalAnalysis.pdf)** · Graduate team research on facial expressions, sleep signals and music recommendations. The project report describes the experiments.
 
----
+## Engineering background
 
-## Technical Skills
+I develop Python and FastAPI applications using Azure OpenAI, Azure AI Search, React and TypeScript. Earlier in my career, I built APIs and integration workflows with Java, Spring Boot, TIBCO and MuleSoft. My accessibility work also informs how I design and review interfaces.
 
-**Languages & Frameworks:** Python, Java, Spring Boot, Shell Scripting, JavaScript, HTML, CSS, Django, AngularJS, Vue.js  
-**Cloud & DevOps:** AWS (EC2, S3), Docker, Kubernetes, Jenkins, Rancher, Git, Bitbucket  
-**Machine Learning & Data:** Scikit-learn, Pandas, NumPy, MLPClassifier, SVM, Decision Tree, Feature Selection, SMIM  
-**Integration & APIs:** REST, SOAP, TIBCO BW, MuleSoft, Workato, XML, JSON, XSLT  
-**Databases & Tools:** SQL, Oracle SQL Developer, MS SQL Server, Postman, JIRA, Microsoft 365  
-**Certifications:** AWS Cloud Practitioner, AWS AI Practitioner, MuleSoft Developer, Workato Automation Pro, Spanish A1
-
----
-## Work Experience
-
-**Senior Associate – PwC**  
-Delivered automation and cloud integration solutions across financial services clients.  
-- Developed scalable APIs using TIBCO BusinessWorks for billing and transaction processing  
-- Automated business workflows for cloud services like Workday and Salesforce  
-- Collaborated with cross-functional teams in agile environments to drive delivery
-
-**Technical Specialist – Netrovert Software**  
-Led API integrations and cloud service delivery for global banking clients.  
-- Implemented real-time CRM data sync between Salesforce and backend systems  
-- Built REST/SOAP APIs using MuleSoft and TIBCO for retail banking platforms  
-- Spearheaded migration of legacy integration systems to containerized deployments
-
-**Consultant – TIBCO Software**  
-- Delivered over 100 production-ready APIs for multinational clients like DBS and Citi  
-- Designed scalable enterprise workflows using TIBCO BW, EMS, and Java  
-- Optimized monitoring and error-handling infrastructure for API reliability
----
-
-## Projects
-
-### GMU Student Survey App – Django  
-- Built a full-stack Django app to collect and manage post-campus-visit survey responses  
-- Deployed on AWS EC2 with Jenkins-managed CI/CD pipeline  
-- Designed for future extension with REST APIs, PostgreSQL migration, and analytics dashboards  
-- [Demo Video](https://drive.google.com/file/d/...)  
-- [Resume](https://drive.google.com/file/d/1UlBKTyN55YOLlqZ4BDUzkJJLJmhYku0b/view?usp=sharing)
-
-### GMU Survey Microservices – Spring Boot + Vue.js  
-- Developed a microservices-based survey system with Spring Boot backend and Vue.js frontend  
-- Dockerized, deployed using Kubernetes and Rancher, and connected to AWS RDS (MySQL)  
-- Implemented automated CI/CD using Jenkins and GitHub Actions
-
-### Emotion-Aware Music Recommendation System  
-- Real-time mood detection using OpenCV + FER-2013 facial data  
-- Integrated wearable-derived signals (heart rate and sleep) for multi-modal emotion analysis  
-- Trained SVM and Decision Tree classifiers for emotion-to-playlist mapping  
-- Explored Spotify API and chatbot interface for music suggestions
-
----
-
-## Research
-
-Working with Professors Missy Cummings and Wanyi Chen on crash injury prediction using high-dimensional datasets.  
-- Conducted comparative analysis of feature selection techniques: MRMR, RFE, SFS  
-- Implemented the Selective Missing Indicator Method (SMIM) to handle missing data  
-- Evaluated models using cross-validation with F1 and AUC metrics
-
----
-
-## Leadership & Impact
-
-- Graduate Professional Assistant, Housing and Residence Life, GMU  
-  Led housing tour logistics, trained student staff, and streamlined scheduling for 60+ weekly tours across two communities.
-
-- Peer Educator, Counseling & Psychological Services (CAPS)  
-  Promoted mental health awareness to 500+ students through tabling events, presentations, and campaign weeks.
-
-- Kindness Ambassador, Center for the Advancement of Well-Being  
-  Selected to foster an inclusive, supportive environment through well-being and peer support initiatives.
-
-- Event Organizer, Korean ArtPop Symposium (2024)  
-  Designed and executed an intercultural storytelling workshop attended by 120+ students and staff.
-
----
-
-
+Based in the Washington, DC area. [Connect on LinkedIn](https://www.linkedin.com/in/jhansi-sneha-kamsali/).
