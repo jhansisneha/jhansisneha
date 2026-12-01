@@ -1,12 +1,12 @@
 # Jhansi Sneha Kamsali
 
-**Applied AI Engineer | LLM Applications, Backend APIs & Enterprise Integration**
+**Software Engineer | Applied AI, Backend Systems & Enterprise Integration**
 
-I build software that helps people find information in documents and use it to make decisions. As an AI developer at LCG supporting NIH, I work on a production chat application and document review pilots. My work spans retrieval with Azure AI Search, model integration with Azure OpenAI, Python APIs with FastAPI, and reviewer-facing interfaces in React and TypeScript.
+I’m a software engineer with 8+ years of experience. At LCG, I develop AI applications for NIH using Python, FastAPI, Azure OpenAI, React, and TypeScript. My work includes building backend services, integrating language models, and shipping features for a production chat application.
 
-I bring 8+ years of software engineering experience. At TIBCO, I worked on more than 100 APIs. At Netrovert and PwC, I built enterprise integrations and backend services using tools including MuleSoft and Spring Boot. That background shapes how I approach AI features today, from connecting source systems to handling failures and making results understandable to users.
+At TIBCO, I worked on more than 100 APIs. At Netrovert and PwC, I developed backend services and enterprise integrations using Java, Spring Boot, and MuleSoft.
 
-I earned my MS in Computer Science at George Mason University, where I also work in digital accessibility. I review websites against WCAG and test how people navigate forms and content with assistive technology.
+I hold an MS in Computer Science from George Mason University, where I also work in digital accessibility. I evaluate websites against WCAG and test forms and navigation with assistive technology.
 
 ## Selected projects
 
@@ -14,4 +14,4 @@ I earned my MS in Computer Science at George Mason University, where I also work
 - **[Campus Survey](https://github.com/jhansisneha/gmu-vue-survey-fullstack)** · A Vue application backed by FastAPI and SQLite. Visitors submit campus feedback, then browse, edit and delete responses in a persistent survey workflow.
 - **[Multimodal Emotion Analysis](https://github.com/jhansisneha/emotion-detection-multimodal-clean/blob/main/Group11_EmotionDetectionUsingMultiModalAnalysis.pdf)** · Graduate team research on facial expressions, sleep signals and music recommendations. The project report describes the experiments.
 
-Based in the Washington, DC area and open to relocation for applied AI and backend engineering roles. [Connect on LinkedIn](https://www.linkedin.com/in/jhansi-sneha-kamsali/).
+Based in the Washington, DC area and open to relocation. [Connect on LinkedIn](https://www.linkedin.com/in/jhansi-sneha-kamsali/).
